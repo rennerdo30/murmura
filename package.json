@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@convex-dev/auth": "^0.0.95",
-    "convex": "^1.46.0",
+    "convex": "^1.51.2",
     "edge-tts-universal": "^1.4.0",
     "jszip": "^3.10.2",
     "kokoro-js": "^1.2.1",
