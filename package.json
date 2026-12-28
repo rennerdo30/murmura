@@ -14,12 +14,12 @@
     "setup-kokoro": "./tools/setup-kokoro.sh"
   },
   "dependencies": {
-    "@convex-dev/auth": "^0.0.100",
-    "convex": "^1.51.2",
+    "@convex-dev/auth": "^2.1.0",
+    "convex": "^1.52.0",
     "edge-tts-universal": "^1.4.0",
     "jszip": "^3.10.2",
     "kokoro-js": "^1.2.1",
-    "next": "^16.4.6",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-icons": "^5.7.0",
@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@types/fs-extra": "^11.0.4",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.12",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19",
     "axios": "^1.21.1",
@@ -36,12 +36,12 @@
     "commander": "^15.1.0",
     "dotenv": "^18.0.10",
     "eslint": "^10.14.0",
-    "eslint-config-next": "^16.4.6",
+    "eslint-config-next": "^16.5.3",
     "fs-extra": "^11.4.1",
-    "glob": "^15.0.3",
+    "glob": "^15.0.8",
     "png-to-ico": "^3.0.2",
     "tsx": "^4.23.15",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "sharp": "^0.35.6",
